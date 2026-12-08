@@ -1,18 +1,18 @@
 class Containerhive < Formula
   desc "Swarm it. Build it. Run it"
   homepage "https://github.com/ContainerHive/ContainerHive"
-  version "2.1.1"
+  version "2.1.2"
 
   depends_on "zstd" => :build
 
   on_macos do
     on_arm do
-      url "https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.1/darwin-arm64.tar.zst"
-      sha256 "c0284d67274a8c00a2960234e12cc8a71697e62175e1b6c5821bbec2bcd58fff"
+      url "https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.2/darwin-arm64.tar.zst"
+      sha256 "63fec1434c95f00dbae1f0b727b21642fee355bbfbbb5e508bccbf9286960ffc"
     end
     on_intel do
-      url "https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.1/darwin-amd64.tar.zst"
-      sha256 "0d4c7fece47ee00bb40e3bbc0e8295e0b0fcb51f7e65221cfeebc96e35fd497e"
+      url "https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.2/darwin-amd64.tar.zst"
+      sha256 "143e03b1e4543cd0a0f4a661b133f41ef0556331401770fb53e630385d0fb67f"
     end
   end
 
